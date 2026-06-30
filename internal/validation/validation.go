@@ -85,5 +85,8 @@ func HandleValidationErrors(err error) gin.H {
 		return gin.H{"error": errors}
 	}
 
-	return gin.H{"error": "Yeu cau khong hop le" + err.Error()}
+	return gin.H{
+		"error":  "Yeu cau khong hop le",
+		"detail": err.Error(),
+	}
 }
