@@ -76,6 +76,10 @@ func HandleValidationErrors(err error) gin.H {
 				errors[fieldPath] = fmt.Sprintf("%s phai dung dinh dang la email", fieldPath)
 			case "datetime":
 				errors[fieldPath] = fmt.Sprintf("%s phai dung dinh dang la nam, thang, ngay", fieldPath)
+			case "email_advanced":
+				errors[fieldPath] = fmt.Sprintf("%s nay trong danh sach bi cam", fieldPath)
+			case "password_strong":
+				errors[fieldPath] = fmt.Sprintf("%s phai it nhat 8 ky tu bao gom (chu thuong, chu in hoa, so va ky tu dac biet)", fieldPath)
 			case "file_ext":
 				allowedValues := strings.Join(strings.Split(e.Param(), " "), ", ")
 				errors[fieldPath] = fmt.Sprintf("%s phai la 1 trong cac gia tri: %s", fieldPath, allowedValues)
