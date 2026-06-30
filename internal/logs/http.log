@@ -1,0 +1,85 @@
+{
+    "level": "info",
+    "method": "GET",
+    "path": "/api/v1/users",
+    "query": "",
+    "client_ip": "::1",
+    "user_agent": "PostmanRuntime/7.51.1",
+    "referer": "",
+    "protocol": "HTTP/1.1",
+    "host": "localhost:8080",
+    "remote_addr": "[::1]:64004",
+    "request_uri": "/api/v1/users",
+    "content_length": 0,
+    "headers": {
+        "Accept": [
+            "*/*"
+        ],
+        "Accept-Encoding": [
+            "gzip, deflate, br"
+        ],
+        "Cache-Control": [
+            "no-cache"
+        ],
+        "Connection": [
+            "keep-alive"
+        ],
+        "Postman-Token": [
+            "875c56fb-968f-45c8-9edb-76d46b484350"
+        ],
+        "User-Agent": [
+            "PostmanRuntime/7.51.1"
+        ],
+        "X-Api-Key": [
+            "d98dd177-ab53-4ecb-9c40-eccfa6d9bcb2"
+        ]
+    },
+    "request_body": {},
+    "status_code": 200,
+    "response_body": "",
+    "duration_ms": 526,
+    "time": "2026-06-30T22:30:47+07:00",
+    "message": "HTTP Request Log"
+}{
+    "level": "info",
+    "method": "GET",
+    "path": "/api/v1/users",
+    "query": "",
+    "client_ip": "::1",
+    "user_agent": "PostmanRuntime/7.51.1",
+    "referer": "",
+    "protocol": "HTTP/1.1",
+    "host": "localhost:8080",
+    "remote_addr": "[::1]:64004",
+    "request_uri": "/api/v1/users",
+    "content_length": 0,
+    "headers": {
+        "Accept": [
+            "*/*"
+        ],
+        "Accept-Encoding": [
+            "gzip, deflate, br"
+        ],
+        "Cache-Control": [
+            "no-cache"
+        ],
+        "Connection": [
+            "keep-alive"
+        ],
+        "Postman-Token": [
+            "fe4c98bc-19ba-4c8b-98ea-70a439d62173"
+        ],
+        "User-Agent": [
+            "PostmanRuntime/7.51.1"
+        ],
+        "X-Api-Key": [
+            "d98dd177-ab53-4ecb-9c40-eccfa6d9bcb2"
+        ]
+    },
+    "request_body": {},
+    "status_code": 200,
+    "response_body": "",
+    "duration_ms": 0,
+    "time": "2026-06-30T22:30:58+07:00",
+    "message": "HTTP Request Log"
+}
