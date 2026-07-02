@@ -1,7 +1,6 @@
 package service
 
 import (
-	"log"
 	"user-management-api/internal/models"
 	"user-management-api/internal/repository"
 	"user-management-api/internal/utils"
@@ -20,11 +19,13 @@ func NewUserService(repo repository.UserRepository) UserSerivce {
 	}
 }
 
-func (us *userService) GetAllUsers() {
-	us.repo.FindAll()
+func (us *userService) GetAllUsers() ([]models.User, error) {
+	users, err := us.repo.FindAll()
+	if err != nil {
+		return nil, utils.WrapError(err, "failed to fetch users", utils.ErrCodeInternal)
+	}
 
-	log.Println("GetAllUsers into userService")
-
+	return users, nil
 }
 
 func (us *userService) CreateUser(user models.User) (models.User, error) {
@@ -50,8 +51,13 @@ func (us *userService) CreateUser(user models.User) (models.User, error) {
 	return user, nil
 }
 
-func (us *userService) GetUserByUUID() {
+func (us *userService) GetUserByUUID(uuid string) (models.User, error) {
+	user, found := us.repo.FindByUUID(uuid)
+	if !found {
+		return models.User{}, utils.NewError("user not found", utils.ErrCodeBadRequest)
+	}
 
+	return user, nil
 }
 
 func (us *userService) UpdateUser() {
