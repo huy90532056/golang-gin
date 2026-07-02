@@ -1,6 +1,8 @@
 package dto
 
-import "user-management-api/internal/models"
+import (
+	"user-management-api/internal/models"
+)
 
 type UserDTO struct {
 	UUID   string `json:"uuid"`
@@ -20,6 +22,24 @@ func MapUserToDTO(user models.User) *UserDTO {
 		Status: mapStatusText(user.Status),
 		Level:  mapLevelText(user.Level),
 	}
+}
+
+func MapUsersToDTO(users []models.User) []UserDTO {
+	dtos := make([]UserDTO, 0, len(users))
+
+	for _, user := range users {
+		dto := UserDTO{
+			UUID:   user.UUID,
+			Name:   user.Name,
+			Email:  user.Email,
+			Age:    user.Age,
+			Status: mapStatusText(user.Status),
+			Level:  mapLevelText(user.Level),
+		}
+		dtos = append(dtos, dto)
+	}
+
+	return dtos
 }
 
 func mapStatusText(status int) string {
